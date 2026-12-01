@@ -1,0 +1,16 @@
+# credenciais: NUNCA versionar
+.env
+*.env
+qiskit-ibm.json
+.qiskit/
+
+# checkpoints brutos da execução (grandes; o banco final em data/banco_quantico*/uniforme_14b.npy é versionado)
+data/banco_quantico*/brutos/
+
+# bancos de ensaio
+data/banco_quantico_simulado/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
