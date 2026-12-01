@@ -1,0 +1,12 @@
+{
+  "modo": "aer",
+  "backend": "aer_simulator",
+  "uso_qpu_total_s": 0.0,
+  "arquivos": [
+    "Z_HQC-GBM.npy",
+    "Z_QUDM-4q.npy",
+    "Z_QUDM.npy",
+    "uniforme_14b.npy"
+  ],
+  "gerado_em": "2026-10-31 02:19:21"
+}

@@ -1,0 +1,50 @@
+{
+  "criado_em": "2026-10-31 02:19:12",
+  "n_numeros": 5040000,
+  "bits_por_numero": 14,
+  "xor": false,
+  "modo": "aer",
+  "backend": "aer_simulator",
+  "layout_fisico": null,
+  "nums_por_shot": 1,
+  "shots": 5040000,
+  "n_traj": 1000,
+  "n_rep": 20,
+  "T": 252,
+  "uso_qpu_s": 0.0,
+  "diagnostico": {
+    "bruto": {
+      "shots": 5040000,
+      "bits_por_shot": 14,
+      "freq1_media": 0.5000108843537415,
+      "freq1_min": 0.49964107142857145,
+      "freq1_max": 0.5003863095238095,
+      "vies_max_abs": 0.00038630952380946937,
+      "freq1_por_clbit": [
+        0.5001,
+        0.49992,
+        0.50039,
+        0.50014,
+        0.50012,
+        0.49974,
+        0.50022,
+        0.4998,
+        0.50003,
+        0.50001,
+        0.49964,
+        0.50029,
+        0.50003,
+        0.49972
+      ]
+    },
+    "inteiros_14b": {
+      "n": 5040000,
+      "qui2": 16505.29686349206,
+      "qui2_p": 0.24900361943957236,
+      "valores_nunca_sorteados": 0,
+      "media_U": 0.4998823438129728,
+      "var_U": 0.08331087226011534,
+      "autocorr_lag1": -0.000318819653005912
+    }
+  }
+}

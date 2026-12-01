@@ -1,0 +1,12 @@
+{
+  "modo": "ibm",
+  "backend": "ibm_marrakesh",
+  "uso_qpu_total_s": 378.0,
+  "arquivos": [
+    "Z_HQC-GBM.npy",
+    "Z_QUDM-4q.npy",
+    "Z_QUDM.npy",
+    "uniforme_14b.npy"
+  ],
+  "gerado_em": "2026-10-31 22:55:05"
+}
